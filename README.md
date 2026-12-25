@@ -15,7 +15,7 @@ Every picture and sound in the film is made by Python code. There are no drawing
 | ![The bazaar at sunrise](preview/opening.jpg) | ![The Kaaba reaches the sky](preview/kaaba_rises.jpg) |
 | ![The noisy bazaar](preview/noisy_bazaar.jpg) | ![At home](preview/at_home.jpg) |
 
-**[Watch the film in youtube]([preview/film-720p.mp4](https://youtu.be/I0dEkbOunQg?si=M4AIq9dbQQF8HKtK))**
+**[Watch the film on YouTube](https://youtu.be/I0dEkbOunQg)**. 
 
 ## Make the film yourself
 
