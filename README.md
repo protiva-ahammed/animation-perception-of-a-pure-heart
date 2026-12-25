@@ -2,10 +2,11 @@
 
 **A story by Protiva Ahammed**
 
-A short animated story (2 min 12 s) about a our heart. It sees according to its light. If the heart is pure the world is clear and we can see it as it is. If it is rusted by sin, wrong-doings it darken pur perception and makes everything dark. As almighty say It is not they are blind ; it is the heart which is blind.   
-A little boys pure heart sees the Kaba as megestic as it touches the heaven, he is amazed by the megestic of Kaba. But with a simple wrong-doing of eating a date collecting from a shop-floor with out telling the owner made it unlawful.It deemed the light of the heart. The Kaba is always magestic as it is touching the heavens. With the rusted heart the boy could not see it anymore; the bazar, the srroundings, matters of the word become so loud in darken heart that the boy can not see it anymore.  
+A short animated story (2 min 12 s) about our heart. It sees according to its light. If the heart is pure, the world is clear and we can see it as it is. If it is rusted by sins and wrongdoings, it darkens our perception and makes everything dark. As the Almighty says, it is not the eyes that are blind; it is the heart that is blind.
 
-Therefore, gurd your heart for Allah because he gave it as a responsibilities. An simple things or ignorance rust it and it gradually corrupts us. It ends up limiting out vision. So return to your creator the most merciful in heaste when you have time.
+A little boy's pure heart sees the Kaaba as so majestic that it touches the heavens, and he is amazed by its majesty. But a simple wrongdoing, eating a date picked up from a shop floor without telling the owner, made it unlawful. It dimmed the light of his heart. The Kaaba is always majestic, as if it is touching the heavens. But with a rusted heart, the boy could not see it anymore; the bazaar, the surroundings, and the matters of the world became so loud in his darkened heart that he could no longer see it.
+
+Therefore, guard your heart for Allah, because He gives it to us as a responsibility. Even simple things or ignorance can rust it, and this gradually corrupts us. It ends up limiting our vision. So return to our Creator, the Most Merciful, in haste, while we still have time.
 
 Every picture and sound in the film is made by Python code. There are no drawings, photos or recordings.
 
