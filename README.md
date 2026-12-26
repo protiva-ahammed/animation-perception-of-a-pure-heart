@@ -17,6 +17,27 @@ Every picture and sound in the film is made by Python code. There are no drawing
 
 **[Watch the film on YouTube](https://youtu.be/I0dEkbOunQg)**. 
 
+
+# How it works
+
+> In this film, a pure heart is a number in the code, and it changes how the whole world is drawn.
+
+Think of a flipbook. The code draws 30 pictures for every second, 3,960 in total, and joins them into a video.
+
+1. **`story.py`** holds the words, the speakers and the time each line starts.
+2. **`voices.py`** gives each line to a free AI voice program (Kokoro), saves the sound and measures its length. The boy's voice is an adult voice made higher.
+3. **`drawing.py`**, **`characters.py`** and **`world.py`** draw everything from simple shapes. A shadow under each shape and a paper grain on top give the paper-cut look.
+4. **`scenes.py`** answers one question: "What does this scene look like at this second?"
+5. **`sound.py`** calculates the wind, birds, footsteps, crowd and chimes with math, then lowers them while someone speaks.
+6. **`make.py`** runs all of this and uses ffmpeg to join the pictures and sound.
+
+## What is special in the code
+
+- **One number controls the vision.** In `world.py`, a number called `k` goes from 0 to 1. As it rises, the bazaar shrinks, the Kaaba grows and the sky changes, all in step. At 0 the boy sees an ordinary view, and at 1 the Kaaba reaches the sky.
+- **One number controls the heart.** `rust` also goes from 0 to 1. It changes the heart's color, spots, glow and beat, and even how low the boy's head hangs.
+- **The message is in the code.** Sin and correction are numbers that change what we see, so the idea of perception is part of how the film is built.
+- **The voices set the timing.** Captions stay up for as long as the voice speaks, and the speaker's head moves gently at the same time.
+- **Any moment can be drawn alone.** A picture depends only on its scene and time, so one scene can be fixed without redoing the rest.
 ## Make the film yourself
 
 You need:
